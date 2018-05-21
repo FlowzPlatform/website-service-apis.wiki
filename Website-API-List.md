@@ -21,7 +21,7 @@ GET : https://api.flowzdigital.com/serverapi/project-configuration/26e8d2efc8734
 Login :
 
 POST :  https://api.flowzdigital.com/auth/api/login
-data : {"password":'123456' ,"email":mdesai@officebrain.com}
+data : {"password":'123456' ,"email":"mdesai@officebrain.com"}
 
 UserInfo : 
 
